@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AMA Veterinária · Amor em cada cuidado</title>
+  <meta name="description" content="Conheça a AMA Veterinária e entre em contato com a equipe. Amor em cada cuidado.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="./ama-logo-original.png" type="image/png">
+  <!-- primeira pintura: a abertura já no fundo do hero, com o tema da URL (?tema=folha) aplicado antes de pintar.
+       A folha do site vem em <link> (segura a pintura até chegar), nunca pelo JS. A abertura e as entradas só
+       existem com o JS no ar (classe .js); se ele não subir em 4 s, a trava cai e a página aparece inteira. -->
+  <script>
+    (function () {
+      var d = document.documentElement, q = new URLSearchParams(location.search);
+      var temas = { cobalto: 1, folha: 1, tomate: 1, uva: 1 };
+      var tema = q.get('tema');
+      if (tema && temas[tema] && tema !== 'cobalto') d.classList.add('tema-' + tema);
+      d.style.background = '#ffffff';
+      d.classList.add('js');
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('reduzido');
+      if (q.has('pronto')) d.classList.add('pronto');
+      setTimeout(function () { if (!window.__mypetViva) d.classList.remove('js'); }, 4000);
+    })();
+  </script>
+  <style>
+    body { margin: 0; }
+    .js .abertura { position: fixed; inset: 0; z-index: 300; }
+  </style>
+  <script type="module" crossorigin src="./assets/index-BUwgTASw.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CmV0CAVM.css">
+</head>
+<body>
+  <a class="pular" href="#sobre">Pular para o conteúdo</a>
+  <!-- Abertura: o traço escreve "AMA Veterinária" no fundo do hero, as letras assentam com mola e uma faixa da tinta atravessa a
+     tela e sai inteira, deixando o hero no lugar. Está no HTML para ser a primeira coisa pintada. -->
+<div class="abertura" aria-hidden="true">
+  <div class="abertura__fundo">
+    <img class="abertura__logo ama-logo" src="./ama-logo-original.png" alt="">
+  </div>
+  <div class="abertura__faixa"></div>
+</div>
+
+
+  <header class="barra" data-barra>
+  <nav class="barra__esq" aria-label="Seções">
+    <a class="barra__link" href="#servicos">
+      <svg class="barra__risco" viewBox="0 0 120 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M-10 34 C 0 2, 8 -8, 15 6 S 22 50, 33 36 S 42 -10, 52 4 S 60 50, 71 36 S 80 -10, 90 4 S 98 50, 109 36 S 120 -6, 130 10"/></svg>
+      <span>Serviços</span>
+    </a>
+    <a class="barra__link" href="#sobre">
+      <svg class="barra__risco" viewBox="0 0 120 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M-10 6 C 0 38, 8 48, 16 34 S 24 -10, 35 4 S 44 50, 55 36 S 62 -10, 73 4 S 82 50, 93 36 S 100 -8, 111 6 S 122 46, 130 30"/></svg>
+      <span>Sobre</span>
+    </a>
+  </nav>
+
+  <a class="barra__logo" href="#topo" aria-label="AMA Veterinária, voltar ao começo">
+    <img class="ama-logo" src="./ama-logo-original.png" alt="AMA Veterinária">
+  </a>
+
+  <div class="barra__dir">
+    <p class="barra__horario">Amor em<br>cada cuidado</p>
+    <a class="botao" href="#agendar" data-magnetico>
+      <span class="botao__fundo" aria-hidden="true"></span>
+      <span class="botao__texto">Agendar</span>
+      
+    </a>
+  </div>
+</header>
+
+
+
+  <main>
+    <section class="hero" id="topo" aria-labelledby="hero-titulo">
+  <div class="hero__topo">
+    <h1 class="hero__titulo display" id="hero-titulo">
+      <span class="hero__mascara"><span class="hero__linha">Saúde pra</span></span>
+      <span class="hero__mascara"><span class="hero__linha">dar e lamber</span></span>
+    </h1>
+    <ul class="hero__pilulas">
+      <li class="pilula hero__pilula hero__pilula--1" style="--giro:-6deg"><span class="pilula__mascara"><span class="pilula__texto">Clínica veterinária</span></span></li>
+      <li class="pilula hero__pilula hero__pilula--2" style="--giro:3deg"><span class="pilula__mascara"><span class="pilula__texto">Cães e gatos</span></span></li>
+      <li class="pilula hero__pilula hero__pilula--3" style="--giro:-4deg"><span class="pilula__mascara"><span class="pilula__texto">Amor em cada cuidado</span></span></li>
+    </ul>
+  </div>
+
+  <div class="hero__cena">
+    <img class="hero__poster" src="./img/hero-ama.png" width="1280" height="720" fetchpriority="high"
+      alt="Ilustração de uma veterinária, um tutor, um cachorro e um gato">
+    
+    
+  </div>
+
+  <svg class="hero__laco hero__laco--esq" viewBox="0 0 300 760" aria-hidden="true">
+    <path d="M-70 40 C 70 70, 230 190, 226 360 C 222 520, 70 590, 34 500 C -4 404, 138 352, 214 444 C 290 536, 190 690, -70 740"/>
+  </svg>
+  <svg class="hero__laco hero__laco--dir" viewBox="0 0 300 640" aria-hidden="true">
+    <path d="M370 30 C 210 28, 72 120, 82 262 C 92 400, 262 418, 272 312 C 282 214, 132 196, 120 308 C 108 432, 236 548, 370 586"/>
+  </svg>
+</section>
+
+<div class="fita" aria-hidden="true">
+  <svg class="fita__svg" viewBox="0 0 1440 300">
+    <defs>
+      <path id="fita-caminho" d="M-140 246 C 280 262, 860 170, 1580 40"/>
+      <mask id="fita-mascara" maskUnits="userSpaceOnUse" x="-200" y="-200" width="1840" height="700">
+        <path class="fita__mascara" d="M-140 246 C 280 262, 860 170, 1580 40"/>
+      </mask>
+    </defs>
+    <path class="fita__faixa" d="M-140 246 C 280 262, 860 170, 1580 40"/>
+    <g class="fita__grupo" mask="url(#fita-mascara)">
+      <text class="fita__texto" dy="0.34em"><textPath href="#fita-caminho" startOffset="0"><tspan class="fita__unidade">Bicho bem cuidado • Tutor tranquilo • Rabo abanando • </tspan>Bicho bem cuidado • Tutor tranquilo • Rabo abanando • Bicho bem cuidado • Tutor tranquilo • Rabo abanando • Bicho bem cuidado • Tutor tranquilo • Rabo abanando • </textPath></text>
+    </g>
+  </svg>
+</div>
+
+
+
+    <!-- Sobre: o parágrafo fica preso na tela e acende letra por letra presa à rolagem: a letra sai da tinta apagada,
+     pula na tinta cheia e assenta escura. Três pílulas saltam pelo caminho. -->
+<section class="sobre" id="sobre" data-cena aria-labelledby="sobre-rotulo">
+  <div class="sobre__palco">
+    <p class="rotulo sobre__rotulo" id="sobre-rotulo">Um pouco sobre a gente</p>
+    <p class="sobre__texto" data-acende>
+      <span data-frase>Quem ama sabe: eles fazem parte da família.</span>
+      <span data-frase>Cada focinho tem uma história, cada fase merece atenção.</span>
+      <span data-frase>E o cuidado começa com uma boa conversa.</span>
+      <span data-frase>Conheça a AMA Veterinária e converse com a equipe sobre o seu companheiro.</span>
+    </p>
+    <ul class="sobre__pilulas">
+      <li class="pilula pilula--site sobre__pilula sobre__pilula--1" style="--giro:-7deg">De focinhos a bigodes</li>
+      <li class="pilula pilula--site sobre__pilula sobre__pilula--2" style="--giro:5deg">Cada fase importa</li>
+      <li class="pilula pilula--site sobre__pilula sobre__pilula--3" style="--giro:-3deg">Cuidar é amar</li>
+    </ul>
+  </div>
+</section>
+
+
+    <!-- Fita de fotos: corre sozinha para a esquerda e acelera um pouco com a rolagem (motion/vitrine.js). -->
+<section class="vitrine" data-cena aria-label="Galeria de fotos ilustrativas de animais">
+  <div class="vitrine__trilho" data-vitrine>
+    <figure class="vitrine__foto"><img src="./img/fotos/vitrine-1.webp" alt="Veterinária examinando um cachorro no colo do tutor" width="720" height="720" loading="lazy"></figure>
+    <figure class="vitrine__foto"><img src="./img/fotos/vitrine-2.webp" alt="Gato de olhos verdes olhando para a câmera" width="720" height="720" loading="lazy"></figure>
+    <figure class="vitrine__foto"><img src="./img/fotos/vitrine-3.webp" alt="Filhote dormindo em cima de uma manta" width="720" height="720" loading="lazy"></figure>
+    <figure class="vitrine__foto"><img src="./img/fotos/vitrine-4.webp" alt="Cachorro sorrindo com a língua de fora" width="720" height="720" loading="lazy"></figure>
+    <figure class="vitrine__foto"><img src="./img/fotos/vitrine-5.webp" alt="Gato sendo examinado com estetoscópio" width="720" height="720" loading="lazy"></figure>
+    <figure class="vitrine__foto"><img src="./img/fotos/vitrine-6.webp" alt="Cachorro idoso deitado tranquilo" width="720" height="720" loading="lazy"></figure>
+    <figure class="vitrine__foto"><img src="./img/fotos/vitrine-7.webp" alt="Tutor abraçando o cachorro" width="720" height="720" loading="lazy"></figure>
+    <figure class="vitrine__foto"><img src="./img/fotos/vitrine-8.webp" alt="Gato filhote brincando" width="720" height="720" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- Pacientes: seis cards que abrem de um recorte pequeno e assentam inclinando em 3D; no hover (ou no toque), um
+     pincel da tinta atravessa a foto e deixa o desenho do mesmo bicho no lugar (motion/pacientes.js). -->
+<section class="pacientes" id="pacientes" aria-labelledby="pacientes-titulo">
+  <header class="cabeca">
+    <p class="rotulo cabeca__rotulo">Nosso universo pet</p>
+    <div class="titulo-duplo" data-titulo-duplo>
+      <h2 class="titulo-duplo__preto display" id="pacientes-titulo">Cada um com<br>seu jeitinho</h2>
+      <p class="titulo-duplo__tinta display" aria-hidden="true">Cada um com<br>seu jeitinho</p>
+    </div>
+  </header>
+
+  <div class="pacientes__grade">
+    <article class="caso" data-caso>
+      <div class="caso__moldura"><div class="caso__img">
+        <img class="caso__foto" src="./img/fotos/caso-1.webp" alt="Imagem ilustrativa: vira-lata caramelo, em pé na rua" width="800" height="1000" loading="lazy">
+        <img class="caso__desenho" src="./img/desenhos/caso-1.webp" alt="" width="800" height="1000" loading="lazy">
+      </div></div>
+      <div class="caso__legenda">
+        <span class="caso__inicial" aria-hidden="true">P</span>
+        <h3 class="caso__nome">Companhia</h3>
+        <p class="caso__info">De todas as horas · imagem ilustrativa</p>
+      </div>
+    </article>
+    <article class="caso" data-caso>
+      <div class="caso__moldura"><div class="caso__img">
+        <img class="caso__foto" src="./img/fotos/caso-2.webp" alt="Imagem ilustrativa: gata cinza de olhos amarelos, olhando para cima" width="800" height="1000" loading="lazy">
+        <img class="caso__desenho" src="./img/desenhos/caso-2.webp" alt="" width="800" height="1000" loading="lazy">
+      </div></div>
+      <div class="caso__legenda">
+        <span class="caso__inicial" aria-hidden="true">M</span>
+        <h3 class="caso__nome">Curiosidade</h3>
+        <p class="caso__info">Em cada descoberta · imagem ilustrativa</p>
+      </div>
+    </article>
+    <article class="caso" data-caso>
+      <div class="caso__moldura"><div class="caso__img">
+        <img class="caso__foto" src="./img/fotos/caso-3.webp" alt="Imagem ilustrativa: golden retriever, com a língua de fora" width="800" height="1000" loading="lazy">
+        <img class="caso__desenho" src="./img/desenhos/caso-3.webp" alt="" width="800" height="1000" loading="lazy">
+      </div></div>
+      <div class="caso__legenda">
+        <span class="caso__inicial" aria-hidden="true">T</span>
+        <h3 class="caso__nome">Alegria</h3>
+        <p class="caso__info">Em forma de abanada · imagem ilustrativa</p>
+      </div>
+    </article>
+    <article class="caso" data-caso>
+      <div class="caso__moldura"><div class="caso__img">
+        <img class="caso__foto" src="./img/fotos/caso-4.webp" alt="Imagem ilustrativa: salsicha, olhando para o lado" width="800" height="1000" loading="lazy">
+        <img class="caso__desenho" src="./img/desenhos/caso-4.webp" alt="" width="800" height="1000" loading="lazy">
+      </div></div>
+      <div class="caso__legenda">
+        <span class="caso__inicial" aria-hidden="true">N</span>
+        <h3 class="caso__nome">Carinho</h3>
+        <p class="caso__info">Que cabe no colo · imagem ilustrativa</p>
+      </div>
+    </article>
+    <article class="caso" data-caso>
+      <div class="caso__moldura"><div class="caso__img">
+        <img class="caso__foto" src="./img/fotos/caso-5.webp" alt="Imagem ilustrativa: gato laranja filhote, curioso" width="800" height="1000" loading="lazy">
+        <img class="caso__desenho" src="./img/desenhos/caso-5.webp" alt="" width="800" height="1000" loading="lazy">
+      </div></div>
+      <div class="caso__legenda">
+        <span class="caso__inicial" aria-hidden="true">F</span>
+        <h3 class="caso__nome">Personalidade</h3>
+        <p class="caso__info">De sobra · imagem ilustrativa</p>
+      </div>
+    </article>
+    <article class="caso" data-caso>
+      <div class="caso__moldura"><div class="caso__img">
+        <img class="caso__foto" src="./img/fotos/caso-6.webp" alt="Imagem ilustrativa: buldogue francês, sentado olhando para a câmera" width="800" height="1000" loading="lazy">
+        <img class="caso__desenho" src="./img/desenhos/caso-6.webp" alt="" width="800" height="1000" loading="lazy">
+      </div></div>
+      <div class="caso__legenda">
+        <span class="caso__inicial" aria-hidden="true">B</span>
+        <h3 class="caso__nome">Amizade</h3>
+        <p class="caso__info">Para a vida toda · imagem ilustrativa</p>
+      </div>
+    </article>
+  </div>
+
+</section>
+
+<!-- Fecho da grade: a frase da tinta com duas pílulas e o botão para o Instagram -->
+<section class="pacientes-fim" data-fecho aria-labelledby="pacientes-fim-titulo">
+  <div class="pacientes__fim">
+    <h2 class="pacientes__frase display" id="pacientes-fim-titulo">A gente podia continuar,<br>mas o Instagram tem mais.</h2>
+    <span class="pilula pilula--site pacientes__pilula pacientes__pilula--1" style="--giro:-6deg" aria-hidden="true">cães e gatos</span>
+    <span class="pilula pilula--site pacientes__pilula pacientes__pilula--2" style="--giro:4deg" aria-hidden="true">imagens ilustrativas</span>
+    <a class="botao botao--grande pacientes__botao" href="https://www.instagram.com/amaveterinaria/" target="_blank" rel="noopener" data-magnetico>
+      <span class="botao__fundo" aria-hidden="true"></span>
+      <span class="botao__texto">Ver no Instagram</span>
+      
+    </a>
+  </div>
+</section>
+
+
+    <!-- Serviços: um fio grosso da tinta (a guia) serpenteia pela seção e se desenha com a rolagem. Cada serviço é uma conta
+     no fio: quando o fio chega, o ícone abre entre as duas palavras e o balão com a descrição salta inclinado
+     (motion/fio.js monta o caminho pelos ícones e cuida do resto). -->
+<section class="servicos" id="servicos" data-cena aria-labelledby="servicos-titulo">
+  <header class="cabeca cabeca--esq">
+    <p class="rotulo cabeca__rotulo">Converse sobre o cuidado do seu pet</p>
+    <div class="titulo-duplo" data-titulo-duplo>
+      <h2 class="titulo-duplo__preto display" id="servicos-titulo">Cuidado em<br>cada fase</h2>
+      <p class="titulo-duplo__tinta display" aria-hidden="true">Cuidado em<br>cada fase</p>
+    </div>
+  </header>
+
+  <div class="servicos__corpo" style="--total:8" data-fio>
+    <svg class="fio" aria-hidden="true">
+      <path class="fio__base"/>
+      <path class="fio__tinta"/>
+      <g class="fio__plaquinha">
+        <circle r="13" class="fio__argola"/>
+        <path class="fio__osso" d="M-30 -10 a10 10 0 1 1 10 -10 h40 a10 10 0 1 1 10 10 a10 10 0 1 1 -10 10 h-40 a10 10 0 1 1 -10 -10z" transform="translate(0 34)"/>
+      </g>
+    </svg>
+
+    <ol class="servicos__lista">
+      <li class="servico" style="--x:66%; --i:0">
+        <h3 class="servico__nome display"><span class="servico__palavra">Consulta</span><span class="servico__icone"><svg viewBox="0 0 64 64" class="icone icone--estetoscopio"><path class="ic-linha" d="M17 8 V24 Q17 38 30 38 Q43 38 43 24 V8"/><path class="ic-linha" d="M30 38 V45 Q30 56 40 56 Q49 56 49 47 V42"/><g class="ic-pendulo"><circle class="ic-tinta" cx="49" cy="36" r="7"/><circle class="ic-linha" cx="49" cy="36" r="7"/></g><path class="ic-linha" d="M13 8 H21 M39 8 H47"/></svg></span><span class="servico__palavra">geral</span></h3>
+        <p class="servico__balao">Converse com a equipe sobre a avaliação do seu pet e os próximos passos.</p>
+      </li>
+      <li class="servico servico--olhos" style="--x:40%; --i:1">
+        <h3 class="servico__nome display"><span class="servico__palavra">Oftalmologia</span><span class="servico__icone"><svg viewBox="0 0 64 64" class="icone icone--olho"><path class="ic-papel" d="M4 32 Q32 0 60 32 Q32 64 4 32Z"/><path class="ic-linha" d="M4 32 Q32 0 60 32 Q32 64 4 32Z"/><circle class="ic-tinta" cx="32" cy="32" r="11"/><circle class="ic-papel" cx="35" cy="28" r="3"/></svg></span><span class="servico__palavra">veterinária</span></h3>
+        <p class="servico__balao">Cuidado especializado para a saúde dos olhos do seu pet. Converse com a equipe para agendar.</p>
+      </li>
+      <li class="servico" style="--x:27%; --i:2">
+        <h3 class="servico__nome display"><span class="servico__palavra">Vacinas</span><span class="servico__icone"><svg viewBox="0 0 64 64" class="icone icone--seringa"><g transform="rotate(-45 32 32)"><rect class="ic-papel" x="22" y="14" width="20" height="32" rx="3"/><rect class="ic-tinta ic-liquido" x="22" y="30" width="20" height="16" rx="2"/><rect class="ic-linha" x="22" y="14" width="20" height="32" rx="3"/><g class="ic-embolo"><path class="ic-linha" d="M32 14 V2 M25 2 H39"/></g><path class="ic-linha" d="M18 14 H46 M32 46 V52 M32 52 V62"/></g></svg></span><span class="servico__palavra">em dia</span></h3>
+        <p class="servico__balao">Tire suas dúvidas sobre o calendário de vacinação e a prevenção.</p>
+      </li>
+      <li class="servico" style="--x:58%; --i:3">
+        <h3 class="servico__nome display"><span class="servico__palavra">Exames</span><span class="servico__icone"><svg viewBox="0 0 64 64" class="icone icone--tubo"><path class="ic-papel" d="M22 6 H42 V48 A10 10 0 0 1 22 48 Z"/><path class="ic-tinta" d="M22 30 H42 V48 A10 10 0 0 1 22 48 Z"/><path class="ic-linha" d="M22 6 H42 V48 A10 10 0 0 1 22 48 Z M18 6 H46"/><circle class="ic-bolha ic-bolha--1" cx="29" cy="44" r="2.6"/><circle class="ic-bolha ic-bolha--2" cx="35" cy="48" r="2"/><circle class="ic-bolha ic-bolha--3" cx="32" cy="40" r="1.6"/></svg></span><span class="servico__palavra">laboratoriais</span></h3>
+        <p class="servico__balao">Consulte a disponibilidade dos exames e as orientações de preparo.</p>
+      </li>
+      <li class="servico" style="--x:74%; --i:4">
+        <h3 class="servico__nome display"><span class="servico__palavra">Raio-X</span><span class="servico__icone"><svg viewBox="0 0 64 64" class="icone icone--osso"><rect class="ic-tinta" x="6" y="10" width="52" height="44" rx="6"/><rect class="ic-linha" x="6" y="10" width="52" height="44" rx="6"/><path class="ic-osso" d="M20 26 a5 5 0 1 1 6 -5 L38 33 a5 5 0 1 1 5 6 a5 5 0 1 1 -6 5 L25 32 a5 5 0 1 1 -5 -6z"/><path class="ic-varredura" d="M10 18 H54"/></svg></span><span class="servico__palavra">e ultrassom</span></h3>
+        <p class="servico__balao">Confirme com a equipe os exames de imagem e como agendar.</p>
+      </li>
+      <li class="servico" style="--x:30%; --i:5">
+        <h3 class="servico__nome display"><span class="servico__palavra">Cirurgia</span><span class="servico__icone"><svg viewBox="0 0 64 64" class="icone icone--curativo"><g class="ic-balanca"><g transform="rotate(-35 32 32)"><rect class="ic-papel" x="6" y="22" width="52" height="20" rx="10"/><rect class="ic-tinta" x="22" y="22" width="20" height="20"/><rect class="ic-linha" x="6" y="22" width="52" height="20" rx="10"/><path class="ic-linha" d="M22 22 V42 M42 22 V42"/><circle class="ic-ponto" cx="13" cy="29" r="1.4"/><circle class="ic-ponto" cx="13" cy="35" r="1.4"/><circle class="ic-ponto" cx="51" cy="29" r="1.4"/><circle class="ic-ponto" cx="51" cy="35" r="1.4"/></g></g></svg></span><span class="servico__palavra">e castração</span></h3>
+        <p class="servico__balao">Converse sobre avaliação, preparo e acompanhamento de procedimentos.</p>
+      </li>
+      <li class="servico" style="--x:63%; --i:6">
+        <h3 class="servico__nome display"><span class="servico__palavra">Saúde</span><span class="servico__icone"><svg viewBox="0 0 64 64" class="icone icone--dente"><path class="ic-papel" d="M18 10 Q32 4 46 10 Q54 16 50 30 Q46 42 44 56 Q41 60 38 54 L34 40 Q32 36 30 40 L26 54 Q23 60 20 56 Q18 42 14 30 Q10 16 18 10Z"/><path class="ic-linha" d="M18 10 Q32 4 46 10 Q54 16 50 30 Q46 42 44 56 Q41 60 38 54 L34 40 Q32 36 30 40 L26 54 Q23 60 20 56 Q18 42 14 30 Q10 16 18 10Z"/><path class="ic-tinta ic-brilho" d="M50 2 L52 8 L58 10 L52 12 L50 18 L48 12 L42 10 L48 8Z"/></svg></span><span class="servico__palavra">bucal</span></h3>
+        <p class="servico__balao">Peça orientação sobre os cuidados com dentes e gengivas.</p>
+      </li>
+      <li class="servico" style="--x:34%; --i:7">
+        <h3 class="servico__nome display"><span class="servico__palavra">Cuidado</span><span class="servico__icone"><svg viewBox="0 0 64 64" class="icone icone--coracao"><g class="ic-bate"><path class="ic-tinta" d="M32 54 C 10 40, 4 26, 12 16 C 19 8, 28 11, 32 19 C 36 11, 45 8, 52 16 C 60 26, 54 40, 32 54Z"/><path class="ic-linha" d="M32 54 C 10 40, 4 26, 12 16 C 19 8, 28 11, 32 19 C 36 11, 45 8, 52 16 C 60 26, 54 40, 32 54Z"/></g><path class="ic-pulso" pathLength="1" d="M4 34 H20 L25 26 L30 42 L35 30 L38 34 H60"/></svg></span><span class="servico__palavra">contínuo</span></h3>
+        <p class="servico__balao">Confirme os recursos disponíveis para o acompanhamento do seu pet.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+
+    <!-- Depoimentos: um baralho de cartões tortos num bloco da tinta. Clique na metade de cima (ou seta para cima, ou
+     arrastar para cima no toque) tira o cartão da frente para o alto e ele volta pelo fundo; a metade de baixo traz o
+     de baixo de volta. Sozinho, o baralho anda a cada ~5 s enquanto ninguém mexe (motion/baralho.js). -->
+<section class="depoimentos" id="depoimentos" data-cena aria-labelledby="depoimentos-titulo">
+  <header class="cabeca">
+    <p class="rotulo cabeca__rotulo">Cuidado no dia a dia</p>
+    <div class="titulo-duplo" data-titulo-duplo>
+      <h2 class="titulo-duplo__preto display" id="depoimentos-titulo">Pequenos gestos,<br>grandes cuidados</h2>
+      <p class="titulo-duplo__tinta display" aria-hidden="true">Pequenos gestos,<br>grandes cuidados</p>
+    </div>
+  </header>
+
+  <div class="baralho" data-baralho data-tinta tabindex="0" role="region" aria-roledescription="carrossel" aria-label="Dicas para a rotina do pet. Use as setas para cima e para baixo.">
+    <ol class="baralho__pilha">
+      <li class="cartao" aria-roledescription="dica">
+        <p class="cartao__titulo display">Uma rotina de cuidado começa na atenção</p>
+        <div class="cartao__pe">
+          <div class="cartao__quem"><img class="dica-logo" src="./ama-logo-original.png" alt=""><span><strong>AMA Veterinária</strong>Para conversar e cuidar</span></div>
+          <p class="cartao__texto">Anote mudanças na rotina do seu pet para compartilhar com a equipe veterinária.</p>
+        </div>
+      </li>
+      <li class="cartao" aria-roledescription="dica">
+        <p class="cartao__titulo display">Cada fase traz novas descobertas</p>
+        <div class="cartao__pe">
+          <div class="cartao__quem"><img class="dica-logo" src="./ama-logo-original.png" alt=""><span><strong>AMA Veterinária</strong>Para conversar e cuidar</span></div>
+          <p class="cartao__texto">Filhotes, adultos e idosos têm necessidades diferentes. Busque orientação individual.</p>
+        </div>
+      </li>
+      <li class="cartao" aria-roledescription="dica">
+        <p class="cartao__titulo display">Seu olhar faz parte do cuidado</p>
+        <div class="cartao__pe">
+          <div class="cartao__quem"><img class="dica-logo" src="./ama-logo-original.png" alt=""><span><strong>AMA Veterinária</strong>Para conversar e cuidar</span></div>
+          <p class="cartao__texto">Observe hábitos, apetite e comportamento e leve suas dúvidas para a consulta.</p>
+        </div>
+      </li>
+      <li class="cartao" aria-roledescription="dica">
+        <p class="cartao__titulo display">Dúvidas merecem uma boa conversa</p>
+        <div class="cartao__pe">
+          <div class="cartao__quem"><img class="dica-logo" src="./ama-logo-original.png" alt=""><span><strong>AMA Veterinária</strong>Para conversar e cuidar</span></div>
+          <p class="cartao__texto">Confirme preparo, horários e orientações diretamente com a equipe da AMA.</p>
+        </div>
+      </li>
+      <li class="cartao" aria-roledescription="dica">
+        <p class="cartao__titulo display">Mais momentos juntos, todos os dias</p>
+        <div class="cartao__pe">
+          <div class="cartao__quem"><img class="dica-logo" src="./ama-logo-original.png" alt=""><span><strong>AMA Veterinária</strong>Para conversar e cuidar</span></div>
+          <p class="cartao__texto">Carinho e acompanhamento caminham juntos na vida do seu companheiro.</p>
+        </div>
+      </li>
+    </ol>
+    <div class="baralho__marcas" aria-hidden="true"></div>
+    <span class="baralho__cursor" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 19 V5 M6 11 L12 5 L18 11"/></svg></span>
+    <p class="sr" aria-live="polite" data-baralho-aviso></p>
+  </div>
+</section>
+
+
+    <!-- Dúvidas: as perguntas são balões de conversa. Abrir encolhe o balão da pergunta para a metade, com contorno, e a
+     resposta sai como balão da clínica, à direita, com o avatar dela (motion/faq.js). O cachorro de cone dorme ao lado. -->
+<section class="faq" id="duvidas" aria-labelledby="faq-titulo">
+  <div class="faq__esq">
+    <header class="cabeca cabeca--esq">
+      <p class="rotulo cabeca__rotulo">Perguntas frequentes</p>
+      <div class="titulo-duplo" data-titulo-duplo>
+        <h2 class="titulo-duplo__preto display" id="faq-titulo">O que todo<br>tutor pergunta</h2>
+        <p class="titulo-duplo__tinta display" aria-hidden="true">O que todo<br>tutor pergunta</p>
+      </div>
+    </header>
+    <figure class="faq__soneca">
+      <img src="./img/dormindo.webp" width="900" height="618" loading="lazy" alt="Cachorro dormindo de cone numa almofada, com a pata enfaixada">
+      <svg class="faq__zzz" viewBox="0 0 120 120" aria-hidden="true">
+        <path class="zzz zzz--1" d="M14 86 H34 L14 106 H34"/>
+        <path class="zzz zzz--2" d="M44 56 H70 L44 82 H70"/>
+        <path class="zzz zzz--3" d="M80 16 H112 L80 48 H112"/>
+      </svg>
+    </figure>
+  </div>
+
+  <ul class="faq__lista" data-faq>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r1" id="p1">Como falar com a AMA?</button>
+      <div class="pergunta__resposta" id="r1" role="region" aria-labelledby="p1"><p>Acesse @amaveterinaria no Instagram e envie sua mensagem para a equipe.</p><span class="avatar-marca" aria-hidden="true"><img src="./ama-logo-original.png" alt=""></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r2" id="p2">Como confirmar os horários?</button>
+      <div class="pergunta__resposta" id="r2" role="region" aria-labelledby="p2"><p>Confirme os horários e a disponibilidade diretamente com a equipe antes de ir.</p><span class="avatar-marca" aria-hidden="true"><img src="./ama-logo-original.png" alt=""></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r3" id="p3">Como saber quais animais são atendidos?</button>
+      <div class="pergunta__resposta" id="r3" role="region" aria-labelledby="p3"><p>Informe a espécie e a idade do seu companheiro ao entrar em contato. A equipe confirma o atendimento adequado.</p><span class="avatar-marca" aria-hidden="true"><img src="./ama-logo-original.png" alt=""></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r4" id="p4">Como preparo meu gato para a visita?</button>
+      <div class="pergunta__resposta" id="r4" role="region" aria-labelledby="p4"><p>Pergunte à equipe sobre transporte e preparo para o atendimento do seu gato.</p><span class="avatar-marca" aria-hidden="true"><img src="./ama-logo-original.png" alt=""></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r5" id="p5">Posso acompanhar meu pet?</button>
+      <div class="pergunta__resposta" id="r5" role="region" aria-labelledby="p5"><p>Consulte a equipe sobre o acompanhamento do tutor em cada tipo de atendimento.</p><span class="avatar-marca" aria-hidden="true"><img src="./ama-logo-original.png" alt=""></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r6" id="p6">Como consultar os valores?</button>
+      <div class="pergunta__resposta" id="r6" role="region" aria-labelledby="p6"><p>Solicite os valores e as condições diretamente à equipe no Instagram.</p><span class="avatar-marca" aria-hidden="true"><img src="./ama-logo-original.png" alt=""></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r7" id="p7">Como confirmar convênios?</button>
+      <div class="pergunta__resposta" id="r7" role="region" aria-labelledby="p7"><p>Informe o nome do seu plano para confirmar se existe atendimento e quais condições se aplicam.</p><span class="avatar-marca" aria-hidden="true"><img src="./ama-logo-original.png" alt=""></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r8" id="p8">Como tirar dúvidas sobre castração?</button>
+      <div class="pergunta__resposta" id="r8" role="region" aria-labelledby="p8"><p>Peça orientação sobre avaliação, exames, preparo e recuperação. Cada animal precisa de avaliação individual.</p><span class="avatar-marca" aria-hidden="true"><img src="./ama-logo-original.png" alt=""></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r9" id="p9">Como confirmar atendimento em casa?</button>
+      <div class="pergunta__resposta" id="r9" role="region" aria-labelledby="p9"><p>Consulte a equipe sobre a disponibilidade e a região de atendimento.</p><span class="avatar-marca" aria-hidden="true"><img src="./ama-logo-original.png" alt=""></span></div>
+    </li>
+    <li class="pergunta">
+      <button class="pergunta__botao" type="button" aria-expanded="false" aria-controls="r10" id="p10">As imagens do site são de pacientes?</button>
+      <div class="pergunta__resposta" id="r10" role="region" aria-labelledby="p10"><p>As fotos e ilustrações vieram do modelo de referência e são ilustrativas. Conheça a rotina real da AMA no Instagram.</p><span class="avatar-marca" aria-hidden="true"><img src="./ama-logo-original.png" alt=""></span></div>
+    </li>
+  </ul>
+</section>
+
+
+  </main>
+  <!-- Rodapé: bloco inteiro na tinta. O título sobe por linhas com mola; o nome gigante nasce achatado no pé e estica
+     até o tamanho com uma mola elástica (motion/rodape.js). -->
+<footer class="rodape" id="agendar" data-tinta aria-labelledby="rodape-titulo">
+  <div class="rodape__topo">
+    <div class="rodape__chamada">
+      <h2 class="rodape__titulo display" id="rodape-titulo">
+        <span class="rodape__mascara"><span class="rodape__linha">Pronto, chega de site.</span></span>
+        <span class="rodape__mascara"><span class="rodape__linha">Bora marcar?</span></span>
+      </h2>
+      <a class="botao botao--claro botao--grande" href="https://www.instagram.com/amaveterinaria/" target="_blank" rel="noopener" data-magnetico>
+        <span class="botao__fundo" aria-hidden="true"></span>
+        <span class="botao__texto">Conversar pelo Instagram</span>
+        
+      </a>
+      <div class="rodape__contato">
+        <p class="rodape__rotulo">Fale com a gente</p>
+        <a class="rodape__link" href="https://www.instagram.com/amaveterinaria/">@amaveterinaria</a>
+        
+      </div>
+    </div>
+
+    <div class="rodape__colunas">
+      <nav class="rodape__bloco" aria-label="Menu do rodapé">
+        <p class="rodape__rotulo">Menu</p>
+        <a class="rodape__link" href="#servicos">Serviços</a>
+        <a class="rodape__link" href="#sobre">Sobre</a>
+        <a class="rodape__link" href="#pacientes">Pacientes</a>
+        <a class="rodape__link" href="#duvidas">Dúvidas</a>
+      </nav>
+      <div class="rodape__bloco">
+        <p class="rodape__rotulo">Redes</p>
+        <a class="rodape__link rodape__link--seta" href="https://www.instagram.com/amaveterinaria/" target="_blank" rel="noopener">Instagram<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5 L11.5 4.5 M5.5 4.5 H11.5 V10.5"/></svg></a>
+        
+        <a class="rodape__link rodape__link--seta" href="https://www.instagram.com/amaveterinaria/" target="_blank" rel="noopener">Instagram<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5 L11.5 4.5 M5.5 4.5 H11.5 V10.5"/></svg></a>
+      </div>
+      <div class="rodape__bloco">
+        <p class="rodape__rotulo">Horário</p>
+        <p class="rodape__texto">Consulte a equipe para<br>confirmar horários.</p>
+        <p class="rodape__rotulo rodape__rotulo--2">Endereço</p>
+        <p class="rodape__texto">Peça a localização atual<br>no Instagram da AMA.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="rodape__nome" aria-hidden="true">
+    <img class="rodape__marca ama-logo-rodape" src="./ama-logo-original.png" alt="Logo original da AMA Veterinária">
+  </div>
+
+  <div class="rodape__pe">
+    <!-- identificação exigida na publicidade de estabelecimento veterinário (Resolução CFMV 1.649/2025, art. 4º, § 3º):
+         o nome e o número de inscrição no CRMV do responsável técnico. Os da demo são fictícios. -->
+    <p class="rodape__rt">AMA Veterinária · Fotos e ilustrações do modelo de referência. Consulte os serviços diretamente com a equipe.</p>
+    <p>© 2026 AMA Veterinária · Clínica veterinária</p>
+    <p>Feito por gente que gosta de bicho.</p>
+    <a class="rodape__link" href="#topo">Voltar ao começo</a>
+  </div>
+</footer>
+
+
+
+</body>
+</html>
+
